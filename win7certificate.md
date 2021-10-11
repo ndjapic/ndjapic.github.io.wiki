@@ -1,0 +1,2 @@
+[Исправка за Виндоуз 7](https://support.microsoft.com/en-us/topic/support-for-urgent-trusted-root-updates-for-windows-root-certificate-program-in-windows-a4ac4d6c-7c62-3b6e-dfd2-377982bf3ea5)
+за грешку са датумом сертификата
