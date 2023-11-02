@@ -5,3 +5,7 @@
 # Пропорционалност
 
 [Фотографије табле](https://photos.app.goo.gl/cHmb8pWzU5Qrmnem6)
+
+# Алгебра функција
+
+[Фотографије табле](https://photos.app.goo.gl/dC47fQoQ4ZsUR5iH8)
