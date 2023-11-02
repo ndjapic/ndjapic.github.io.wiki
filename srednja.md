@@ -4,3 +4,4 @@
 
 # Пропорционалност
 
+[Фотографије табле](https://photos.app.goo.gl/cHmb8pWzU5Qrmnem6)
