@@ -39,4 +39,4 @@
 Прости бројеви су: 2, 3, 5, 7, 11, 13, 17, 19, 23, ...
 
 [Ератостеново сито](https://sr.wikipedia.org/sr-ec/%D0%95%D1%80%D0%B0%D1%82%D0%BE%D1%81%D1%82%D0%B5%D0%BD%D0%BE%D0%B2%D0%BE_%D1%81%D0%B8%D1%82%D0%BE)
-[игрица](https://ndjapic.github.io/mat5/Deljivost/Eratosten.html)
+| [игрица](https://ndjapic.github.io/mat5/Deljivost/Eratosten.html)
