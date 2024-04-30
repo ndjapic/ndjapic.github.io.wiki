@@ -1,6 +1,10 @@
 # Четвороугао
 
-[Фотографије табле](https://photos.app.goo.gl/aYJhsS1giq4ZT8sZA)
+|
+[Фотографије табле](https://photos.app.goo.gl/aYJhsS1giq4ZT8sZA) |
+[Линкови](https://ndjapic.github.io/zayopa/m6/06-cetvorougao/) |
+[Контролни задаци](https://drive.google.com/drive/folders/0B-Ml4P4pFIzwRm5NdFNRRGpDM1k?resourcekey=0-t_nAy3rfvGXxxAgHi7Nw4Q&usp=drive_link) |
+[Конструкције](https://www.geogebra.org/m/M4nP9UTB) |
 
 ## Понављање градива петог разреда
 
